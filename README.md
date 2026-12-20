@@ -26,4 +26,4 @@ Requires Android 8.0+.
 
 ## Credits
 
-Original tool by [hdrover](https://github.com/hdrover/discord-drover). Android port written by Claude.
+Based on [Discord Drover](https://github.com/hdrover/discord-drover) by hdrover. Android port by [Asim Ahmed](https://github.com/Awesomekabi).
